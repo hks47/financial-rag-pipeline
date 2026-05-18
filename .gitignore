@@ -1,0 +1,19 @@
+# Secrets — never commit
+notebooks/00_setup_secrets*
+.env
+*.env
+secrets/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Databricks
+.databricks/
+*.dbc
+
+# OS
+.DS_Store
+Thumbs.db
